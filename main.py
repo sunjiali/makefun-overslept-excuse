@@ -1,4 +1,7 @@
-"""The funniest excuse you overslept with."""
+"""The funniest excuse you overslept with.
+
+Written for the make.fun one-line bounty; entry.txt holds the line.
+"""
 
 import os
 from pathlib import Path
